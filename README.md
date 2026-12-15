@@ -8,9 +8,13 @@ Engineering AI-driven solutions that connect technology, industrial operations, 
 
 ## About Me
 
-Engineering and technology professional with over a decade of experience in intelligent systems, industrial automation, applied artificial intelligence, and digital transformation.
+I am an engineering and technology professional with over a decade of experience in intelligent systems and industrial automation, plus nine years in digital transformation and technology implementation.
 
-My professional focus is on designing and integrating AI-driven solutions for real-world industrial and enterprise challenges.
+My background combines applied artificial intelligence, machine learning, computer vision, industrial systems architecture, and OT/IT integration with technical leadership and business understanding.
+
+I bridge the gap between AI capabilities and real-world operational challenges, from identifying opportunities and evaluating technical feasibility to designing, integrating, and validating engineering solutions with a successful business implementation case.
+
+My current technical focus includes AI engineering, agentic systems, intelligent automation, and developing reliable AI solutions for industrial and enterprise environments.
 
 ---
 
