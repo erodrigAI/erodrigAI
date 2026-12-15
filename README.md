@@ -37,7 +37,7 @@ My current technical focus includes AI engineering, agentic systems, intelligent
 
 ### [Industrial AI Operations · QEdge (Quality Edge Control)](https://github.com/erodrigAI/industrial-ai-ops-copilot)
 
-Edge automatically inspects industrial parts with AI, flags defects in about a second, and sends quality data to the cloud, turning inspection into data for business decisions.
+QEdge automatically inspects industrial parts with AI, flags defects in about a second, and sends quality data to the cloud, turning inspection into data for business decisions.
 
 Under the hood: YOLO locates each part and a PatchCore anomaly model judges it OK/NOK without needing labeled defects, optimized with OpenVINO to run on standard hardware. Results flow over MQTT through an LTE IoT gateway to Google Cloud. Next stages add LLM-based shift reports and a RAG assistant grounded in operating procedures.
 
@@ -50,7 +50,7 @@ Under the hood: YOLO locates each part and a PatchCore anomaly model judges it O
 
 | Stage | Status |
 |---|---|
-| v01 · Vision (YOLO26n + PatchCore) | ✅ Published |
+| v01 · Vision (YOLO26n + PatchCore) | 🔜 Coming |
 | v02 · Integration (API, desktop app, MQTT, OpenVINO) | 🔜 Coming |
 | v03 · Automation + RAG (n8n, PostgreSQL) | 🔜 Coming |
 
